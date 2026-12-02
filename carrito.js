@@ -383,3 +383,10 @@ a.wa-btn.bgc-secondary,a.bgc-secondary{background:transparent!important;color:in
     else setTimeout(go, 60);
   } catch (e) {}
 })();
+
+/* Buscador de todo el catálogo (buscador.js + productos.json) */
+(function () {
+  if (window.__bgsCargado) return; window.__bgsCargado = true;
+  var s = document.createElement('script'); s.src = '/buscador.js'; s.defer = true;
+  (document.head || document.documentElement).appendChild(s);
+})();
